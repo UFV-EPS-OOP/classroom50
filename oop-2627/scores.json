@@ -13,6 +13,19 @@
           "kind": "commit"
         }
       ]
+    },
+    "es001": {
+      "type": "individual",
+      "entries": [],
+      "collected_at": "2026-12-15T14:12:59Z",
+      "detected": [
+        {
+          "owner": "ibarcia-prof",
+          "count": 1,
+          "latest_datetime": "2026-12-15T14:10:40Z",
+          "kind": "commit"
+        }
+      ]
     }
   }
 }
