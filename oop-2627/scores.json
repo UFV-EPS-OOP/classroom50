@@ -1,4 +1,18 @@
 {
   "schema": "classroom50/scores/v1",
-  "assignments": {}
+  "assignments": {
+    "ej001": {
+      "type": "individual",
+      "entries": [],
+      "collected_at": "2026-12-15T14:00:07Z",
+      "detected": [
+        {
+          "owner": "ibarcia-prof",
+          "count": 1,
+          "latest_datetime": "2026-11-19T15:02:12Z",
+          "kind": "commit"
+        }
+      ]
+    }
+  }
 }
